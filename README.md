@@ -1,2 +1,22 @@
-# indie-song-release-promo-kit-free
-Free version of the Indie Song Release Promo Kit skill. Pro version available on Agensi.
+# Indie Song Release Promo Kit — Free Starter
+
+Plan an independent song release: store links, bio, cover checks, 14-day promo calendar and honest play-count tracking.
+
+**English:** A free starter edition by Le Trung Dung: the core workflow and checklist. The Pro edition on Agensi adds the full playbook, scoring rubric, templates, worked examples and a validator script.
+
+**Tiếng Việt:** Bản khởi đầu miễn phí của Lê Trung Dũng: quy trình cốt lõi và danh sách kiểm tra. Bản Pro trên Agensi có thêm playbook đầy đủ, thang điểm, mẫu biểu, ví dụ làm thật và script kiểm tra.
+
+## Core workflow
+1. Verify every store link plays the correct version before announcing
+2. Check cover art at thumbnail size; title and artist must stay readable
+3. Write one short bio and one long bio, same facts in both
+4. Prepare announcement copy in the artist's own voice
+5. Schedule 14 days of posts without spamming any channel
+6. Track plays per store weekly; report real numbers only
+
+## Deliverables
+- Verified store-link sheet
+- Bio and announcement copy pack
+- 14-day promo calendar with tracking table
+
+MIT licence. Contributions welcome — see CONTRIBUTING.md.
