@@ -20,3 +20,8 @@ Plan an independent song release: store links, bio, cover checks, 14-day promo c
 - 14-day promo calendar with tracking table
 
 MIT licence. Contributions welcome — see CONTRIBUTING.md.
+
+## Download
+
+`GITHUB-INDIE-SONG-RELEASE-PROMO-KIT-FREE-V1-1-3.zip` — the current free package (v1.1.3, clean audited build). Unzip it and use the `SKILL.md` inside with your AI agent.
+
